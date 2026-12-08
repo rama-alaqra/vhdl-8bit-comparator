@@ -1,4 +1,4 @@
-# Advanced-digital-coures-project
+# VHDL 8-bit Comparator
 ## Above is the report , and below are the details :
 
 This project involves the implementation of an 8-bit comparator using VHDL and the software Active-HDL. The comparator will be structurally designed using two types of 8-bit adders: the Carry Ripple Adder and the Carry Look-ahead Adder. In stage 2, the comparator will also be implemented as a magnitude comparator. The comparator will be made synchronous with no glitches by feeding it through flip-flops with the appropriate clock speed, which will be determined by finding the maximum delay in each type of implementation. The project will include functional verification for the two designs, which will be simulated to ensure proper functioning.
